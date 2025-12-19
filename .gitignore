@@ -1,0 +1,20 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+
+# Virtual Environments (CRITICAL: Do not upload these)
+my_env/
+env/
+venv/
+.conda/
+
+# OS System Files
+.DS_Store
+Thumbs.db
+
+# VS Code Settings
+.vscode/
+
+# Large Models (Optional: YAMNet is small enough to upload, but typically we ignore heavy models)
+# models/*.h5
+# models/*.pb
